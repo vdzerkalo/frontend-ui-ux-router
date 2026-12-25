@@ -1,0 +1,5 @@
+interface:
+  display_name: "Frontend UI/UX Router"
+  short_description: "Pick the right design, UX, motion or review skill for a frontend task"
+policy:
+  allow_implicit_invocation: false
